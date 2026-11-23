@@ -1,5 +1,6 @@
 # Airway Tree Modeling for Endobronchial Surgery 2026 (ATM'26) Challenge Benchmark
 
+**[ATM26 website & leaderboard](https://journey1234-liu.github.io/atm26/)**
 
 [![License](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/licenses/MIT)
 
